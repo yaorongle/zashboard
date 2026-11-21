@@ -35,3 +35,7 @@ payload:
   # —— 国产AI大模型 ——
   - +.zcode.z.ai
   - +.z.ai
+
+  # —— 邮箱 ——
+  - +.live.com
+  - +.microsoftonline.com
