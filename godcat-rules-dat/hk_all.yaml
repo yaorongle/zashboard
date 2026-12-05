@@ -49,6 +49,8 @@ payload:
   - +.ocsp.sectigo.com
   - +.bodintl.com
 
+  - +.shacombank.com.hk
+
 
   # —— 数字/虚拟银行 ——
   - +.pingandb.com
@@ -74,7 +76,7 @@ payload:
   - +.guardsquare.com
   - +.queue-it.net
   - +.guardsquare.com
-
+  
   
   # —— 香港本土生活与电信 ——
   - +.hkjc.com
@@ -89,6 +91,7 @@ payload:
   - +.alicdn.com
   - +.unpkg.com
   - +.tapngo.com.hk
+
 
   # —— 香港TVB/myTVsuper ——
   - +.tvb.com
