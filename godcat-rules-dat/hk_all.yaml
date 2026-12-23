@@ -96,10 +96,7 @@ payload:
   # —— 香港CSL / HKT VoWiFi ——
   - +.hkjc.com
   - +.hkcsl.com
-  - +.epc.mnc000.mcc454.pub.3gppnetwork.org
-  - +.epc.mnc002.mcc454.pub.3gppnetwork.org
-  - +.ims.mnc000.mcc454.3gppnetwork.org
-  - +.ims.mnc002.mcc454.3gppnetwork.org
+  - +.mcc454.pub.3gppnetwork.org
 
   # —— 香港TVB/myTVsuper ——
   - +.tvb.com
